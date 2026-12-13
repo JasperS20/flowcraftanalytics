@@ -1,0 +1,17 @@
+/*
+	Instead of importing the 'tailwind.css' base file, we import Tailwind's source files separately.
+	This ensures styles aren’t placed in @layer directives like @layer utility, components, or base.
+	If we don't do this, Tailwind will place our styles in the @layers and Gutenberg will overwrite them.
+*/
+
+/* prettier-ignore */
+@import 'tailwindcss/theme.css' source(none); /* prettier-ignore */
+@import 'tailwindcss/preflight.css' source(none); /* prettier-ignore */
+@import 'tailwindcss/utilities.css' source(none);
+
+/* Files to scan */
+@source './../../**/*.{blade.php,php,js,jsx}';
+@source './../../../app/**/*.php';
+
+/* Theme variables */
+@import './theme';
