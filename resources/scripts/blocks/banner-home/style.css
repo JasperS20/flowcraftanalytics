@@ -1,0 +1,47 @@
+@reference '@styles/base/config.css';
+@reference '@styles/base/utilities.css';
+@reference '@styles/base/custom-variants.css';
+
+:root {
+  --banner-bg-color: var(--color-primary);
+  --banner-color: var(--color-white);
+  --banner-content-padding: var(--spacing-size-6) 0;
+  --banner-image-ratio: 2 / 1;
+  --banner-image-width: 100%;
+
+  @variant md {
+    --banner-image-ratio: auto;
+    --banner-image-width: 50vw;
+    --banner-content-padding: var(--spacing-size-7) var(--spacing-size-7)
+      var(--spacing-size-7) 0;
+  }
+}
+
+.wp-block-theme-banner-home {
+  @apply mb-section bg-(--banner-bg-color) text-(--banner-color);
+  --heading-color: var(--banner-color);
+}
+
+.wp-block-theme-banner-home__container {
+  @apply container grid md:grid-cols-12;
+}
+
+.wp-block-theme-banner-home__content {
+  @apply normalize-child-margin p-(--banner-content-padding) md:col-span-6;
+}
+
+.wp-block-theme-banner-home__image-container {
+  @apply max-md:order-first max-md:-mx-(--container-padding) md:relative md:col-span-6;
+}
+
+.wp-block-theme-banner-home__image {
+  @apply aspect-(--banner-image-ratio) w-(--banner-image-width) max-w-none object-cover md:absolute md:top-0 md:bottom-0 md:left-0 md:h-full! md:min-h-0;
+}
+
+.wp-block-theme-banner-home:has(+ .wp-block-theme-section.has-background) {
+  @apply mb-0;
+
+  + .wp-block-theme-section.has-background {
+    @apply mt-0;
+  }
+}

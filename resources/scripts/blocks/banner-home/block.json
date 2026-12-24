@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "theme/banner-home",
+	"title": "Banner home",
+	"category": "theme",
+	"description": "Een homepage banner met een afbeelding en een uitgelicht tekstblok.",
+	"supports": {
+		"align": false,
+		"multiple": false,
+		"html": false,
+		"reusable": false
+	},
+	"attributes": {
+		"focalPoint": {
+			"type": "object",
+			"default": { "x": 0.5, "y": 0.5 }
+		},
+		"imageId": {
+			"type": "number",
+			"default": 0
+		}
+	}
+}
+

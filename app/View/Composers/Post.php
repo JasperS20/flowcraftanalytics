@@ -18,6 +18,23 @@ class Post extends Composer
     ];
 
     /**
+     * Whether the page header should render the title.
+     *
+     * On a single post or page the title is left out when the content
+     * already has its own h1 (or a post title block).
+     */
+    public function showTitle(): bool
+    {
+        if (! is_singular()) {
+            return true;
+        }
+
+        $content = get_post_field('post_content');
+
+        return ! str_contains($content, '<h1') && ! str_contains($content, 'wp:post-title');
+    }
+
+    /**
      * Retrieve the post title.
      */
     public function title(): string

@@ -1,5 +1,6 @@
 <?php
 
+use App\Providers\BlockServiceProvider;
 use App\Providers\ThemeServiceProvider;
 use Roots\Acorn\Application;
 
@@ -34,6 +35,7 @@ require $composer;
 
 Application::configure()
     ->withProviders([
+        BlockServiceProvider::class,
         ThemeServiceProvider::class,
     ])
     ->boot();

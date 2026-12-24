@@ -56,7 +56,7 @@ add_action('admin_print_footer_scripts', function () {
     }
 
     echo Vite::withEntryPoints([
-        'resources/js/editor.js',
+        'resources/scripts/editor.js',
     ])->toHtml();
 });
 

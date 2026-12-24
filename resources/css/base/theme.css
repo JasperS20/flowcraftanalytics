@@ -1,7 +1,7 @@
 @theme static {
   /* Colors */
   --color-primary: var(--color-primary-600);
-  --color-primary-50: #f1f6fe;
+  --color-primary-50: #eaf2fb; /* From design */
   --color-primary-100: #e2ecfc;
   --color-primary-200: #bfd9f8;
   --color-primary-300: #87baf2;
@@ -11,20 +11,20 @@
   --color-primary-700: #0f4b95;
   --color-primary-800: #10417c;
   --color-primary-900: #133767;
-  --color-primary-950: #0d2344;
+  --color-primary-950: #0b2545; /* From design */
 
-  --color-secondary: var(--color-secondary-200);
-  --color-secondary-50: #fcf8f1; /* Background color from design */
-  --color-secondary-100: #f6e6bb; /* From design */
-  --color-secondary-200: #f1d896;
-  --color-secondary-300: #eac05f;
-  --color-secondary-400: #e5a93a;
-  --color-secondary-500: #dd8b23;
-  --color-secondary-600: #c36a1c;
-  --color-secondary-700: #a24c1b;
-  --color-secondary-800: #843c1c;
-  --color-secondary-900: #6d321a;
-  --color-secondary-950: #3e180a;
+  --color-secondary: var(--color-secondary-400);
+  --color-secondary-50: #fefbe8;
+  --color-secondary-100: #fff7c2;
+  --color-secondary-200: #ffea87;
+  --color-secondary-300: #ffd843;
+  --color-secondary-400: #ffc928; /* From design */
+  --color-secondary-500: #efaa03;
+  --color-secondary-600: #ce8100;
+  --color-secondary-700: #a45a04;
+  --color-secondary-800: #88470b;
+  --color-secondary-900: #733a10;
+  --color-secondary-950: #431d05;
 
   --color-gray-400: #8b95a2; /* 3.0:1 contrast on white background */
   --color-black: #3b3037; /* From design - text color */

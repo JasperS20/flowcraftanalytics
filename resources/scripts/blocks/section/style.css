@@ -1,0 +1,19 @@
+@reference '@styles/base/config.css';
+@reference '@styles/base/utilities.css';
+@reference '@styles/base/custom-variants.css';
+
+.wp-block-theme-section {
+  @apply create-main-content-alignment normalize-child-margin my-section;
+
+  &.has-background {
+    @apply py-section;
+
+    &:has(+ .wp-block-theme-section.has-background) {
+      @apply mb-0;
+    }
+
+    + .wp-block-theme-section.has-background {
+      @apply mt-0;
+    }
+  }
+}

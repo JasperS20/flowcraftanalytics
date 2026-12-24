@@ -1,3 +1,5 @@
-<div class="page-header">
-  <h1>{!! $title !!}</h1>
-</div>
+@if ($showTitle())
+  <div class="page-header alignwide">
+    <h1>{!! $title !!}</h1>
+  </div>
+@endif
