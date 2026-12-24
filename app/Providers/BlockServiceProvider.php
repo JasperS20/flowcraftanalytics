@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use App\Blocks\Block;
 use Illuminate\Support\Facades\View;
+use Illuminate\Support\Facades\Vite;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
 
@@ -38,8 +39,39 @@ class BlockServiceProvider extends ServiceProvider
                 default => [],
             };
 
-            register_block_type($path, $args);
+            register_block_type($path, [...$args, ...$this->registerBlockStyles($name)]);
         }
+    }
+
+    /**
+     * Register the block's compiled style.css and editor-style.css (Vite entries, see vite.config.js).
+     *
+     * WordPress loads style_handles on the frontend and in the editor canvas, editor_style_handles only in the editor.
+     *
+     * @return array<string, string[]>
+     */
+    protected function registerBlockStyles(string $name): array
+    {
+        $files = [
+            'style_handles' => 'style.css',
+            'editor_style_handles' => 'editor-style.css',
+        ];
+
+        $args = [];
+
+        foreach ($files as $key => $file) {
+            if (! file_exists(resource_path("scripts/blocks/{$name}/{$file}"))) {
+                continue;
+            }
+
+            $handle = 'theme-'.$name.'-'.pathinfo($file, PATHINFO_FILENAME);
+
+            wp_register_style($handle, Vite::asset("resources/scripts/blocks/{$name}/{$file}"), [], null);
+
+            $args[$key] = [$handle];
+        }
+
+        return $args;
     }
 
     /**

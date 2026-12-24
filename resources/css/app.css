@@ -6,6 +6,3 @@
 @import './base/variables';
 @import './base/utilities';
 @import './base/custom-variants';
-
-/* Blocks */
-@import './blocks';

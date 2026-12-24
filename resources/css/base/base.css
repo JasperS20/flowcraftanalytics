@@ -8,7 +8,7 @@ mark {
 }
 
 body {
-  @apply is-body-text flex min-h-screen flex-col bg-secondary-50 text-black underline-offset-4;
+  @apply is-body-text flex min-h-screen flex-col bg-white text-black underline-offset-4;
 }
 
 h1,
@@ -17,10 +17,8 @@ h3,
 h4,
 h5,
 h6 {
-  /* Reset margin for Gutenberg editor. */
   @apply is-heading my-0 text-black;
 
-  /* Break titles on small screen */
   @apply max-sm:break-word max-sm:hyphens-auto;
 }
 
