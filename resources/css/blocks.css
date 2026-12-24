@@ -1,0 +1,5 @@
+/*
+	Custom block styles, loaded on the frontend (app.css) and in the editor canvas (editor.css).
+	Add one line per block: @import '../scripts/blocks/<name>/style.css';
+*/
+@import '../scripts/blocks/section/style.css';

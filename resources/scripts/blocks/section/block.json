@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "theme/section",
+  "title": "Sectie",
+  "category": "theme",
+  "description": "Gebruik dit blok om paginaonderdelen te groeperen en te structureren.",
+  "supports": {
+    "anchor": true,
+    "color": {
+      "text": false,
+      "background": true,
+      "__experimentalDefaultControls": {
+        "background": true
+      }
+    },
+    "html": false
+  }
+}

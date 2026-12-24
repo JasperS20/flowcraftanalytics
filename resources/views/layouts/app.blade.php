@@ -6,7 +6,7 @@
     @php(do_action('get_header'))
     @php(wp_head())
 
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @vite(['resources/css/app.css', 'resources/scripts/app.js'])
   </head>
 
   <body @php(body_class())>
@@ -19,7 +19,7 @@
 
       @include('sections.header')
 
-      <main id="main" class="main">
+      <main id="main" class="main is-main-content create-main-content-alignment">
         @yield('content')
       </main>
 

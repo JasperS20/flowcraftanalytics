@@ -5,7 +5,7 @@ import { wordpressPlugin, wordpressThemeJson } from '@roots/vite-plugin';
 
 // Set APP_URL if it doesn't exist for Laravel Vite plugin
 if (! process.env.APP_URL) {
-  process.env.APP_URL = 'http://example.test';
+  process.env.APP_URL = 'https://flowcraftanalytics.lndo.site';
 }
 
 export default defineConfig({
@@ -15,9 +15,9 @@ export default defineConfig({
     laravel({
       input: [
         'resources/css/app.css',
-        'resources/js/app.js',
+        'resources/scripts/app.js',
         'resources/css/editor.css',
-        'resources/js/editor.js',
+        'resources/scripts/editor.js',
       ],
       refresh: true,
       assets: ['resources/images/**', 'resources/fonts/**'],
@@ -36,7 +36,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@scripts': '/resources/js',
+      '@scripts': '/resources/scripts',
       '@styles': '/resources/css',
       '@fonts': '/resources/fonts',
       '@images': '/resources/images',

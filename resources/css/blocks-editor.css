@@ -1,0 +1,5 @@
+/*
+	Editor-only custom block styles, loaded in the editor canvas (editor.css).
+	Add one line per block: @import '../scripts/blocks/<name>/editor-style.css';
+*/
+@import '../scripts/blocks/section/editor-style.css';
