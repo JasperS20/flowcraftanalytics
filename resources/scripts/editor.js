@@ -5,4 +5,6 @@
  * applies to the custom blocks.
  */
 import './editor/block-restrictions';
+import './editor/block-styles';
+import './editor/default-block-styles';
 import './blocks';

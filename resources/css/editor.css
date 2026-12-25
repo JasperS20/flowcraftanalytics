@@ -7,3 +7,6 @@
 @import './base/motion';
 @import './base/utilities';
 @import './base/custom-variants';
+
+/* Blocks */
+@import './blocks/button/shared';

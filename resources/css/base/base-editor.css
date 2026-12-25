@@ -1,6 +1,6 @@
 /* Styles on body also needs to be on .editor-styles-wrapper */
 .editor-styles-wrapper {
-  @apply is-body-text min-h-0! overflow-x-clip bg-secondary-50 underline-offset-4;
+  @apply is-body-text min-h-0! overflow-x-clip bg-white underline-offset-4;
 
   /* Indicate a title in the post content by dimming title wrapper */
   &:has(h1:not(.editor-post-title)) {
