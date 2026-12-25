@@ -1,0 +1,102 @@
+@reference '@styles/base/config.css';
+@reference '@styles/base/custom-variants.css';
+@reference '@styles/base/utilities.css';
+
+.wp-block-theme-card {
+  @apply flex flex-col gap-(--card-padding) rounded-(--card-radius) bg-(--card-bg-color) p-(--card-padding) shadow-(--card-shadow) transition;
+
+  &:has(> .accordion-wrapper) {
+    @apply h-fit pb-0!;
+  }
+
+  &:has(.wp-block-heading a[href]) {
+    @apply pb-[calc(var(--card-padding)+2rem)];
+
+    a {
+      @apply relative z-1;
+    }
+
+    .wp-block-heading a {
+      @apply static;
+    }
+  }
+}
+
+.wp-block-theme-card__body {
+  @apply normalize-child-margin flex grow flex-col;
+
+  &:has(.wp-block-heading a[href]) {
+    &::after {
+      @apply fontawesome mt-auto block text-right;
+      --fa-icon: '\f061';
+    }
+  }
+
+  .wp-block-heading {
+    a {
+      @apply a-linkable-area text-inherit no-underline;
+
+      &:focus {
+        @apply underline;
+      }
+    }
+
+    &:is(h2) {
+      @apply text-h3;
+    }
+
+    &:has(+ .wp-block-yard-iconlist.is-style-borders) {
+      @apply mb-(--card-padding);
+    }
+  }
+
+  .wp-block-yard-icon {
+    @apply mb-(--card-padding) text-[1.5rem] leading-1 text-primary md:mb-5;
+  }
+
+  /* Iconlist style borders has a different reversed styling in a card */
+  .wp-block-yard-iconlist.is-style-borders {
+    @apply -mr-(--card-padding) mb-0 -ml-(--card-padding);
+
+    &:not(:has(+ .ac)) {
+      @apply mb-4;
+    }
+
+    .wp-block-yard-iconlist-item {
+      @apply flex-row-reverse justify-between border-primary-100 px-(--card-padding) transition duration-50;
+
+      &:first-child {
+        @apply border-t;
+      }
+
+      &:has(.wp-block-yard-iconlist-item__link[href]) {
+        &:hover,
+        &:focus,
+        &:focus-within {
+          @apply bg-primary-100;
+
+          .wp-block-yard-icon-component.fa-arrow-right {
+            @apply translate-x-1.5;
+          }
+        }
+      }
+    }
+
+    .wp-block-yard-icon-component {
+      @apply transition duration-100;
+    }
+
+    .wp-block-yard-iconlist-item__text > a,
+    .wp-block-yard-iconlist-item__link {
+      @apply font-normal text-black no-underline;
+
+      &:focus {
+        @apply underline;
+      }
+    }
+  }
+}
+
+.wp-block-theme-card__image {
+  @apply order-first -mx-(--card-padding) -mt-(--card-padding) aspect-(--card-image-ratio) w-[calc(100%+var(--card-padding)*2)] max-w-[calc(100%+var(--card-padding)*2)] rounded-t-(--card-radius) object-cover;
+}

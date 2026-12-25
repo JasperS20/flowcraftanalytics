@@ -33,11 +33,19 @@
   @apply is-button add-button-icons;
 }
 
-.is-style-secondary .wp-block-button__link {
+.is-style-yellow .wp-block-button__link {
   @apply bg-secondary text-primary-950 border-secondary;
 
   @variant hocus {
     @apply bg-secondary-500 border-secondary-500;
+  }
+}
+
+.is-style-light-blue .wp-block-button__link {
+  @apply bg-primary-100 text-primary-950 border-primary-100;
+
+  @variant hocus {
+    @apply bg-primary-200 border-primary-200;
   }
 }
 

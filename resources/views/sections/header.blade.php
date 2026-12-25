@@ -1,12 +1,12 @@
 <header class="banner">
-  <div class="container flex items-center justify-between gap-x-4 py-4">
+  <div class="container h-(--nav-bar-height) flex items-center justify-between gap-x-4 py-4">
     <a class="brand" href="{{ home_url('/') }}" rel="home">
       {!! $siteName !!}
     </a>
 
     @if (has_nav_menu('primary_navigation'))
       <nav class="nav-primary" aria-label="{{ wp_get_nav_menu_name('primary_navigation') }}">
-        {!! wp_nav_menu(['theme_location' => 'primary_navigation', 'menu_class' => 'nav', 'echo' => false]) !!}
+        {!! wp_nav_menu(['theme_location' => 'primary_navigation', 'menu_class' => 'nav flex flex-row gap-8', 'echo' => false]) !!}
       </nav>
     @endif
   </div>

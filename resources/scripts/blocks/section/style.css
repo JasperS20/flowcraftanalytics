@@ -17,3 +17,9 @@
     }
   }
 }
+
+.wp-block-theme-section.has-primary-600-background-color {
+  * {
+    @apply text-white;
+  }
+}

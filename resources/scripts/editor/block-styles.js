@@ -7,9 +7,13 @@ import domReady from '@wordpress/dom-ready';
 const blockStyles = {
 	'core/button': [
 		{
-			name: 'secondary',
-			label: 'Secundair',
+			name: 'yellow',
+			label: 'Geel',
 		},
+    {
+      name: 'light-blue',
+      label: 'Lichtblauw',
+    }
 	],
 };
 
