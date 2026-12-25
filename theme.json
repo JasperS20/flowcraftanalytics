@@ -142,19 +142,14 @@
         "color": {
           "palette": [
             {
-              "slug": "primary",
-              "color": "var(--color-primary)",
-              "name": "Primair"
-            },
-            {
               "slug": "primary-50",
               "color": "var(--color-primary-50)",
               "name": "Primair (50)"
             },
             {
-              "slug": "white",
-              "color": "var(--color-white)",
-              "name": "Wit"
+              "slug": "primary-600",
+              "color": "var(--color-primary-600)",
+              "name": "Primair (600)"
             }
           ]
         }
