@@ -24,6 +24,10 @@
 
 .wp-block-theme-banner-home__container {
   @apply container grid md:grid-cols-12;
+
+  .wp-block-heading {
+    @apply text-(--banner-color);
+  }
 }
 
 .wp-block-theme-banner-home__content {

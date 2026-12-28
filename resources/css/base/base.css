@@ -17,7 +17,7 @@ h3,
 h4,
 h5,
 h6 {
-  @apply is-heading my-0 text-black;
+  @apply is-heading mt-0 md:mb-10! text-black;
 
   @apply max-sm:break-word max-sm:hyphens-auto;
 }

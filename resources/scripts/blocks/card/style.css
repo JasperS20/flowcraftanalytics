@@ -33,8 +33,10 @@
   }
 
   .wp-block-heading {
+    @apply mb-4!;
+
     a {
-      @apply a-linkable-area text-inherit no-underline;
+      @apply a-linkable-area text-black! no-underline;
 
       &:focus {
         @apply underline;
@@ -45,54 +47,8 @@
       @apply text-h3;
     }
 
-    &:has(+ .wp-block-yard-iconlist.is-style-borders) {
-      @apply mb-(--card-padding);
-    }
-  }
-
-  .wp-block-yard-icon {
-    @apply mb-(--card-padding) text-[1.5rem] leading-1 text-primary md:mb-5;
-  }
-
-  /* Iconlist style borders has a different reversed styling in a card */
-  .wp-block-yard-iconlist.is-style-borders {
-    @apply -mr-(--card-padding) mb-0 -ml-(--card-padding);
-
-    &:not(:has(+ .ac)) {
-      @apply mb-4;
-    }
-
-    .wp-block-yard-iconlist-item {
-      @apply flex-row-reverse justify-between border-primary-100 px-(--card-padding) transition duration-50;
-
-      &:first-child {
-        @apply border-t;
-      }
-
-      &:has(.wp-block-yard-iconlist-item__link[href]) {
-        &:hover,
-        &:focus,
-        &:focus-within {
-          @apply bg-primary-100;
-
-          .wp-block-yard-icon-component.fa-arrow-right {
-            @apply translate-x-1.5;
-          }
-        }
-      }
-    }
-
-    .wp-block-yard-icon-component {
-      @apply transition duration-100;
-    }
-
-    .wp-block-yard-iconlist-item__text > a,
-    .wp-block-yard-iconlist-item__link {
-      @apply font-normal text-black no-underline;
-
-      &:focus {
-        @apply underline;
-      }
+    &:is(h3) {
+      @apply text-h4;
     }
   }
 }

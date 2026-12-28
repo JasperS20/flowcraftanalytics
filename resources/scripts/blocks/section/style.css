@@ -19,7 +19,11 @@
 }
 
 .wp-block-theme-section.has-primary-600-background-color {
-  * {
+  > .wp-block-heading:first-child {
     @apply text-white;
   }
+}
+
+.footer .wp-block-theme-section {
+  @apply my-0 pb-0!;
 }

@@ -13,3 +13,6 @@
 @import './blocks/button/shared';
 @import './blocks/media-text/shared';
 @import './blocks/separator/shared';
+
+/* Components */
+@import './components/footer';

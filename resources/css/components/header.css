@@ -1,0 +1,21 @@
+.header {
+  .menu-item > a {
+    @apply no-underline text-primary font-medium text-lg;
+
+    &:hover {
+      @apply underline text-primary-800;
+    }
+  }
+
+  .nav-btn {
+    @apply bg-secondary py-2 px-4 rounded-full hover:bg-secondary-500;
+
+    a {
+      @apply no-underline text-black font-bold;
+
+      &:hover {
+        @apply no-underline text-black;
+      }
+    }
+  }
+}

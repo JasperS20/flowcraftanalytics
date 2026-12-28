@@ -14,12 +14,6 @@ const defaultUnregisterStyles = [
 	{ block: 'core/quote', styles: [ 'large', 'default', 'plain' ] },
 ];
 
-// Allow project-level overrides
-const unregisterStyles = applyFilters(
-	'yard.default-unused-styles',
-	defaultUnregisterStyles
-);
-
 /**
  * Remove the styles while the block registers, instead of unregistering them
  * on domReady: Vite loads this file as a module script, which runs before
@@ -30,7 +24,7 @@ addFilter(
 	'blocks.registerBlockType',
 	'theme/remove-default-block-styles',
 	( settings, name ) => {
-		const remove = unregisterStyles.find(
+		const remove = defaultUnregisterStyles.find(
 			( { block } ) => block === name
 		)?.styles;
 
