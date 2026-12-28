@@ -4,7 +4,7 @@
   --body-text-font-family: var(--font-sans);
   --body-text-font-weight: 400;
   --heading-color: var(--color-black);
-  --heading-font-family: var(--font-sans);
+  --heading-font-family: var(--font-display);
   --heading-font-weight: 700;
 
   /* @link https://utopia.fyi/type/calculator?c=375,14,1.06,1100,16,1.1,10,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */

@@ -1,0 +1,21 @@
+/*
+  Self-hosted variable fonts (wght axis 300–800).
+  The weight range lets the browser use every weight from the single file
+  instead of synthesizing bold.
+*/
+
+@font-face {
+  font-family: 'Funnel Display';
+  src: url('@fonts/FunnelDisplay-VariableFont_wght.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('@fonts/FunnelSans-VariableFont_wght.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}

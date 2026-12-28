@@ -129,11 +129,6 @@
               "slug": "primary-100",
               "color": "var(--color-primary-100)",
               "name": "Primair (100)"
-            },
-            {
-              "slug": "secondary",
-              "color": "var(--color-secondary)",
-              "name": "Secundair"
             }
           ]
         }

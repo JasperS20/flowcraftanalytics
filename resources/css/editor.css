@@ -1,4 +1,5 @@
 @import './base/config';
+@import './base/fonts';
 
 /* Base */
 @import './base/variables';
@@ -10,4 +11,5 @@
 
 /* Blocks */
 @import './blocks/button/shared';
+@import './blocks/media-text/shared';
 @import './blocks/separator/shared';
