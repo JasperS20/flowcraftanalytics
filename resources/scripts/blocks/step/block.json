@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "theme/step",
+  "title": "Stap",
+  "category": "theme",
+  "description": "Een afzonderlijke stap binnen een stappenplan.",
+  "parent": ["theme/steps"],
+  "allowedBlocks": ["core/heading", "core/paragraph"],
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true,
+      "text": true
+    }
+  }
+}

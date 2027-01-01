@@ -14,6 +14,7 @@ return [
         'content' => [
             'core/button',
             'core/buttons',
+            'core/columns',
             'core/embed',
             'core/file',
             'core/gallery',
@@ -33,6 +34,7 @@ return [
         'minimalContent' => [
             'core/button',
             'core/buttons',
+            'core/columns',
             'core/heading',
             'core/list',
             'core/list-item',
@@ -56,6 +58,7 @@ return [
     'innerBlockRestrictions' => [
         'theme/section' => [
             'blockSet' => 'content',
+            'add' => ['theme/steps'],
         ],
 
         'core/media-text' => [

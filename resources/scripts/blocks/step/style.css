@@ -1,0 +1,20 @@
+@reference '@styles/base/config.css';
+@reference '@styles/base/custom-variants.css';
+@reference '@styles/base/utilities.css';
+
+.wp-block-theme-step {
+  @apply grid grid-cols-[auto_minmax(0,1fr)] gap-x-2;
+
+  &::before {
+    @apply col-start-1 row-start-1 bg-secondary size-12 mr-4 text-3xl rounded-full text-center font-bold place-content-center;
+    content: counter(step);
+  }
+
+  > * {
+    @apply col-start-2 min-w-0;
+  }
+}
+
+.wp-block-theme-step .wp-block-heading {
+  @apply mb-0!;
+}

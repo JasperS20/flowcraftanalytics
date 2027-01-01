@@ -1,0 +1,12 @@
+@reference '@styles/base/config.css';
+@reference '@styles/base/custom-variants.css';
+@reference '@styles/base/utilities.css';
+
+.wp-block-theme-steps {
+  @apply list-none flex flex-col gap-8;
+  counter-reset: step;
+}
+
+.wp-block-theme-steps > .wp-block-theme-step {
+  counter-increment: step;
+}
